@@ -1,0 +1,34 @@
+{
+  "savedAt": "2026-04-12",
+  "source": "state before applying f2-physics-profile.json",
+  "gameScene": {
+    "playerSpeed": 220,
+    "jumpVelocity": -510,
+    "stompBounce": -300,
+    "playerKnockbackX": 180,
+    "playerKnockbackY": -260,
+    "startingLives": 5,
+    "invincibilityDurationMs": 2000,
+    "playerStart": {
+      "x": 128,
+      "y": 360
+    },
+    "playerBody": {
+      "width": 108,
+      "height": 193,
+      "offsetX": 74,
+      "offsetY": 31
+    },
+    "movementModel": {
+      "type": "simple",
+      "notes": [
+        "Horizontal movement used direct velocity assignment with no acceleration model.",
+        "Jump used one fixed launch velocity with no hold, cut, coyote time, or jump buffer.",
+        "Scene relied on arcade world gravity rather than per-state split gravity."
+      ]
+    }
+  },
+  "mainConfig": {
+    "arcadeGravityY": 1200
+  }
+}
